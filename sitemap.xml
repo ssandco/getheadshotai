@@ -257,4 +257,35 @@
   <url><loc>https://getheadshotai.com/cities/launceston.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://getheadshotai.com/cities/sunshine-coast.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://getheadshotai.com/cities/central-coast.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://getheadshotai.com/professions/accountants.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/actors.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/architects.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/authors.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/coaches.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/consultants.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/corporate-teams.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/dentists.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/doctors.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/executives.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/financial-advisors.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/fitness-trainers.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/hairstylists.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/insurance-agents.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/job-seekers.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/lawyers.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/models.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/musicians.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/nurses.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/pharmacists.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/real-estate-agents.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/remote-workers.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/sales-professionals.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/small-business-owners.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/software-engineers.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/speakers.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/startup-founders.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/students.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/teachers.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/professions/therapists.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
