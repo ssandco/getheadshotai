@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Professional Headshots by City | GetHeadshotAI</title>
+<meta name="description" content="Professional headshots by city — find AI headshots for your US city. Upload selfies and get studio-quality professional headshots in about 2 hours, from $29 one-time. No studio visit needed." />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="ProfessionalHeadshotsAI" />
+<meta property="og:title" content="Professional Headshots by City | GetHeadshotAI" />
+<meta property="og:description" content="AI professional headshots for every major US city. Upload selfies, get studio-quality headshots in about 2 hours, from $29 one-time." />
+<link rel="canonical" href="https://getheadshotai.com/cities/" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#ffffff; --bg-soft:#f6f8f7; --surface:#ffffff; --ink:#122019; --ink-2:#33463e;
+    --muted:#5d7269; --line:#e2eae6; --accent:#0d7263; --accent-dark:#0a5a4f;
+    --accent-soft:#e6f3f0; --gold:#c99a3c; --radius:18px;
+    --shadow:0 18px 45px rgba(13,50,42,.10);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1412; --bg-soft:#101b18; --surface:#122019; --ink:#edf4f1; --ink-2:#c3d4cd;
+      --muted:#93a89f; --line:#22352f; --accent:#2fbfa8; --accent-dark:#2fbfa8;
+      --accent-soft:#15302a; --shadow:0 18px 45px rgba(0,0,0,.45);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Manrope",-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:var(--accent);text-decoration:none}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+  h1,h2,h3{line-height:1.18;margin:0;letter-spacing:-.01em}
+  h1{font-size:clamp(2rem,5.2vw,3.4rem);font-weight:800}
+  h2{font-size:clamp(1.55rem,3.4vw,2.25rem);font-weight:800}
+  h3{font-size:1.12rem;font-weight:700}
+  p{margin:0}
+  .lead{font-size:1.13rem;color:var(--ink-2)}
+  .muted{color:var(--muted)}
+  section{padding:72px 0}
+  .soft{background:var(--bg-soft)}
+  .direct{border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 12px 12px 0;padding:14px 18px;font-size:1.02rem;color:var(--ink-2);max-width:820px}
+  .direct strong{color:var(--ink)}
+  .sec-head{max-width:760px;margin-bottom:34px}
+  .sec-head h2{margin-bottom:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--accent);color:#fff;font-weight:700;font-size:1rem;padding:15px 30px;border-radius:999px;border:0;cursor:pointer;transition:transform .15s ease,background .15s ease}
+  .btn:hover{background:var(--accent-dark);transform:translateY(-1px)}
+  .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+  .btn.ghost:hover{border-color:var(--accent)}
+  .btn.small{padding:10px 20px;font-size:.92rem}
+  /* header */
+  header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;gap:26px;height:64px}
+  .wordmark{font-weight:800;font-size:1.06rem;color:var(--ink);letter-spacing:-.02em;white-space:nowrap}
+  .wordmark span{color:var(--accent)}
+  .nav nav{display:flex;gap:22px;margin-left:auto}
+  .nav nav a{color:var(--ink-2);font-weight:600;font-size:.95rem}
+  .nav nav a:hover{color:var(--accent)}
+  .nav .btn{margin-left:6px;white-space:nowrap;flex-shrink:0}
+  .launchbar{background:var(--ink);color:var(--bg);text-align:center;font-size:.88rem;font-weight:600;padding:9px 16px}
+  .launchbar b{color:#7fe3cd}
+  @media (prefers-color-scheme: dark){ .launchbar b{color:#2fbfa8} }
+  /* hero */
+  .hero{padding:64px 0 76px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+  .hero h1{margin-bottom:18px}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero .lead{margin-bottom:14px}
+  .hero-points{display:flex;flex-wrap:wrap;gap:8px 20px;margin:22px 0 28px;color:var(--ink-2);font-weight:600;font-size:.95rem}
+  .hero-points li{list-style:none;display:flex;align-items:center;gap:7px}
+  .hero-points{padding:0}
+  .tick{color:var(--accent);font-weight:800}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+  .hero-note{font-size:.88rem;color:var(--muted);margin-top:14px}
+  .hero-visual{position:relative}
+  .hero-main{border-radius:26px;box-shadow:var(--shadow);width:100%;height:520px;object-fit:cover;object-position:top}
+  .float-card{position:absolute;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:10px;display:flex;gap:10px;align-items:center}
+  .float-card img{width:52px;height:52px;border-radius:10px;object-fit:cover;object-position:top}
+  .float-card b{display:block;font-size:.86rem;line-height:1.25}
+  .float-card small{color:var(--muted);font-size:.76rem}
+  .fc1{left:-26px;bottom:56px}
+  .fc2{right:-14px;top:38px}
+  .fc3{right:18px;bottom:-20px;padding:12px 16px}
+  .fc3 b{font-size:1rem}
+  /* facts */
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+  .fact{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .fact b{display:block;font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:6px}
+  .fact span{font-size:1.04rem;font-weight:700;color:var(--ink)}
+  /* gallery */
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+  .chip{border:1.5px solid var(--line);background:var(--surface);color:var(--ink-2);font:inherit;font-weight:600;font-size:.92rem;padding:8px 18px;border-radius:999px;cursor:pointer}
+  .chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+  .shot{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--surface)}
+  .shot img{width:100%;height:260px;object-fit:cover;object-position:top}
+  .shot figcaption{padding:12px 14px}
+  .shot figcaption b{display:block;font-size:.95rem}
+  .shot figcaption small{color:var(--muted);font-size:.82rem}
+  .shot[hidden]{display:none}
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+  .step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .step .num{width:40px;height:40px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+  .step p{color:var(--muted);font-size:.96rem;margin-top:8px}
+  /* create widget */
+  .creator{display:grid;grid-template-columns:1.25fr .85fr;gap:22px;align-items:start}
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px}
+  .progress{height:4px;background:var(--line);border-radius:99px;overflow:hidden;margin-bottom:8px}
+  .progress i{display:block;height:100%;background:var(--accent);width:20%;transition:width .35s ease}
+  .progress-label{font-size:.85rem;color:var(--muted);font-weight:600;margin-bottom:20px}
+  .drop{border:2px dashed var(--line);border-radius:16px;padding:28px 20px;text-align:center;cursor:pointer;transition:border-color .15s}
+  .drop:hover,.drop.drag{border-color:var(--accent)}
+  .drop b{display:block;font-size:1.02rem;margin-bottom:4px}
+  .drop small{color:var(--muted)}
+  .thumbs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .thumbs figure{margin:0;position:relative}
+  .thumbs img{width:62px;height:62px;object-fit:cover;border-radius:10px}
+  .thumbs button{position:absolute;top:-6px;right:-6px;width:20px;height:20px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);font-size:.7rem;cursor:pointer;line-height:1}
+  .field{margin-top:24px}
+  .field>span{display:block;font-weight:700;margin-bottom:10px}
+  .opt-row{display:flex;flex-wrap:wrap;gap:8px}
+  .opt{border:1.5px solid var(--line);background:var(--surface);color:var(--ink-2);font:inherit;font-weight:600;font-size:.9rem;padding:9px 16px;border-radius:999px;cursor:pointer}
+  .opt[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+  .tips{margin-top:22px;background:var(--accent-soft);border-radius:14px;padding:16px 18px;font-size:.92rem;color:var(--ink-2)}
+  .tips b{color:var(--ink)}
+  .tips ul{margin:8px 0 0;padding-left:18px}
+  .summary h3{margin-bottom:14px}
+  .sum-row{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+  .sum-row span:first-child{color:var(--muted)}
+  .sum-row span:last-child{font-weight:700;text-align:right}
+  .sum-total{display:flex;justify-content:space-between;padding:14px 0 4px;font-size:1.12rem;font-weight:800}
+  .plan-pick{display:grid;gap:8px;margin:14px 0}
+  .plan-pick label{display:flex;gap:10px;align-items:center;border:1.5px solid var(--line);border-radius:12px;padding:11px 14px;cursor:pointer;font-weight:600;font-size:.94rem}
+  .plan-pick label:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}
+  .plan-pick small{margin-left:auto;color:var(--muted);font-weight:600}
+  .plan-pick input{accent-color:var(--accent)}
+  .notice{margin-top:14px;border:1px solid var(--gold);border-radius:12px;padding:12px 14px;font-size:.9rem;color:var(--ink-2);display:none}
+  .notice.show{display:block}
+  /* styles lists */
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+  .list-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .list-card ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:9px;color:var(--ink-2)}
+  .list-card li{display:flex;gap:9px;align-items:baseline}
+  /* pricing */
+  .pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px;align-items:stretch}
+  .price-card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;position:relative}
+  .price-card.popular{border:2px solid var(--accent);box-shadow:var(--shadow)}
+  .badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--accent);color:#fff;font-size:.76rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:5px 14px;border-radius:99px;white-space:nowrap}
+  .price{font-size:2.5rem;font-weight:800;margin:8px 0 2px}
+  .price small{font-size:.95rem;color:var(--muted);font-weight:600}
+  .per-headshot{font-size:.9rem;font-weight:700;color:var(--accent);margin:2px 0 6px}
+  /* hero pricing strip */
+  .hero-pricing{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .hero-pricing a{display:inline-flex;align-items:baseline;gap:7px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink-2);font-weight:600;font-size:.9rem;padding:9px 16px;border-radius:999px}
+  .hero-pricing a:hover{border-color:var(--accent)}
+  .hero-pricing a b{color:var(--ink);font-size:1rem}
+  .hero-pricing a.pop{border-color:var(--accent);background:var(--accent-soft)}
+  /* plan comparison table */
+  .compare-table{margin-top:34px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--surface)}
+  .compare-table table{width:100%;border-collapse:collapse;font-size:.94rem}
+  .compare-table th,.compare-table td{padding:13px 14px;text-align:center;border-bottom:1px solid var(--line);color:var(--ink-2)}
+  .compare-table th:first-child,.compare-table td:first-child{text-align:left;font-weight:700;color:var(--ink)}
+  .compare-table thead th{background:var(--bg-soft);color:var(--ink);font-size:.98rem}
+  .compare-table thead th small{display:block;font-weight:700;color:var(--accent);font-size:.86rem;margin-top:2px}
+  .compare-table tbody tr:last-child td{border-bottom:0}
+  .compare-table td.pop-col{background:var(--accent-soft);font-weight:700;color:var(--ink)}
+  @media (max-width:560px){ .compare-table th,.compare-table td{padding:10px 8px;font-size:.84rem} }
+  .price-card ul{list-style:none;margin:18px 0 24px;padding:0;display:grid;gap:10px;color:var(--ink-2);font-size:.96rem}
+  .price-card ul li{display:flex;gap:9px}
+  .price-card .btn{margin-top:auto}
+  /* who */
+  .who{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:28px}
+  .who article{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .who p{color:var(--muted);font-size:.94rem;margin-top:6px}
+  /* faq */
+  .faq{max-width:840px}
+  details{border:1px solid var(--line);border-radius:14px;background:var(--surface);margin-bottom:10px}
+  summary{cursor:pointer;font-weight:700;padding:17px 20px;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--accent);font-size:1.3rem;font-weight:800;line-height:1}
+  details[open ] summary::after{content:"–"}
+  details p{padding:0 20px 18px;color:var(--ink-2)}
+  /* transform showcase */
+  .transform{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:center;max-width:880px;margin-top:30px}
+  .transform figure{margin:0;text-align:center}
+  .transform .frame{border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+  .transform .phone{border:10px solid var(--ink);border-radius:34px;overflow:hidden;box-shadow:var(--shadow)}
+  .transform img{width:100%;height:340px;object-fit:cover;object-position:top}
+  .transform .phone img{filter:saturate(.82) contrast(.96) brightness(1.03)}
+  .transform figcaption{margin-top:12px;font-weight:700}
+  .transform figcaption small{display:block;color:var(--muted);font-weight:600}
+  .transform .arrow{font-size:2rem;color:var(--accent);font-weight:800}
+  /* share copy */
+  .copy-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+  .copy-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:12px}
+  .copy-card b{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+  .copy-card p{color:var(--ink-2);font-size:.97rem}
+  .copy-card .btn{align-self:flex-start;margin-top:auto}
+  /* compare */
+  .vs-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+  .vs-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .vs-card.featured{border:2px solid var(--accent)}
+  .vs-card h3{margin-bottom:4px}
+  .vs-card .vs-price{font-size:1.5rem;font-weight:800;margin:6px 0 4px}
+  .vs-card ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:11px;color:var(--ink-2);font-size:.96rem}
+  .vs-card ul li{display:flex;gap:9px;align-items:baseline}
+  .vs-card ul li b{color:var(--ink)}
+  .cross{color:#b3543f;font-weight:800;flex-shrink:0}
+  @media (prefers-color-scheme: dark){ .cross{color:#e08a76} }
+  /* guarantee */
+  .guarantee{background:var(--surface);border:2px solid var(--accent);border-radius:22px;padding:30px;display:grid;grid-template-columns:auto 1fr;gap:8px 22px;align-items:start;margin-top:30px}
+  .guarantee .seal{width:54px;height:54px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.5rem;font-weight:800}
+  .guarantee h3{margin-bottom:6px}
+  .guarantee p{color:var(--ink-2);font-size:.97rem;max-width:760px}
+  @media (max-width:900px){ .vs-grid{grid-template-columns:1fr} .guarantee{grid-template-columns:1fr} }
+  /* cta + footer */
+  .final{background:var(--accent-soft);border-radius:26px;padding:52px 34px;text-align:center}
+  .final h2{margin-bottom:12px}
+  .final p{max-width:560px;margin:0 auto 26px;color:var(--ink-2)}
+  footer{padding:44px 0 54px;border-top:1px solid var(--line);margin-top:72px}
+  .foot{display:flex;flex-wrap:wrap;gap:18px 34px;align-items:flex-start;justify-content:space-between}
+  .foot nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+  .foot nav a{color:var(--ink-2);font-weight:600;font-size:.93rem}
+  .foot small{color:var(--muted);display:block;margin-top:10px;max-width:520px}
+  @media (max-width:900px){
+    .wordmark{font-size:.92rem}
+    .nav{gap:12px}
+    .nav .btn{padding:9px 15px;font-size:.84rem;margin-left:auto}
+    .hero-grid,.creator{grid-template-columns:1fr}
+    .hero-main{height:420px}
+    .fc1{left:6px}.fc2{right:6px}
+    .facts,.steps,.pricing,.two-col,.copy-grid{grid-template-columns:1fr}
+    .transform{grid-template-columns:1fr}
+    .transform .arrow{transform:rotate(90deg);justify-self:center}
+    .nav nav{display:none}
+    section{padding:52px 0}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *{transition:none!important}
+  }
+</style>
+</head>
+<body>
+<div class="launchbar">Launching soon — browse styles and pricing below. <b>Checkout opens at launch</b>, and the turnaround and privacy terms on this page describe the service as it will run.</div>
+<header>
+  <div class="wrap nav">
+    <a class="wordmark" href="/">ProfessionalHeadshots<span>AI</span></a>
+    <nav aria-label="Main">
+      <a href="/#examples">Examples</a>
+      <a href="/#how">How it works</a>
+      <a href="/#compare">AI vs photographer</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#teams">For teams</a>
+      <a href="/#privacy">Privacy</a>
+      <a href="/#faq">FAQ</a>
+    </nav>
+    <a class="btn small" href="/#create">Create my headshots</a>
+  </div>
+</header>
+
+<main>
+  <section aria-labelledby="hub-h">
+    <div class="wrap">
+      <p class="muted" style="font-size:.9rem;margin-bottom:14px"><a href="/">Home</a> &nbsp;/&nbsp; Headshots by city</p>
+      <div class="sec-head">
+        <h1 id="hub-h">Professional Headshots by City</h1>
+        <p class="lead">Find professional AI headshots for your city. Every page below works the same way: upload 10–15 selfies from your phone, pick a backdrop and an outfit, and download studio-quality headshots in about 2 hours. The service is fully online — there is no studio to visit in any city, and no appointment to book.</p>
+        <p class="lead">One-time pricing from $29: Basic $29 for 30 headshots, Professional $39 for 50, Executive $59 for 70 with 4K upscale. No subscription.</p>
+      </div>
+      <div class="two-col">
+      <div class="list-card">
+        <h3>Alabama</h3>
+        <ul>
+          <li><a href="/cities/birmingham.html">Professional headshots in Birmingham, AL</a></li>
+          <li><a href="/cities/mobile.html">Professional headshots in Mobile, AL</a></li>
+          <li><a href="/cities/huntsville.html">Professional headshots in Huntsville, AL</a></li>
+          <li><a href="/cities/montgomery.html">Professional headshots in Montgomery, AL</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Alaska</h3>
+        <ul>
+          <li><a href="/cities/anchorage.html">Professional headshots in Anchorage, AK</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Arizona</h3>
+        <ul>
+          <li><a href="/cities/phoenix.html">Professional headshots in Phoenix, AZ</a></li>
+          <li><a href="/cities/tucson.html">Professional headshots in Tucson, AZ</a></li>
+          <li><a href="/cities/mesa.html">Professional headshots in Mesa, AZ</a></li>
+          <li><a href="/cities/chandler.html">Professional headshots in Chandler, AZ</a></li>
+          <li><a href="/cities/scottsdale.html">Professional headshots in Scottsdale, AZ</a></li>
+          <li><a href="/cities/gilbert.html">Professional headshots in Gilbert, AZ</a></li>
+          <li><a href="/cities/glendale-az.html">Professional headshots in Glendale, AZ</a></li>
+          <li><a href="/cities/tempe.html">Professional headshots in Tempe, AZ</a></li>
+          <li><a href="/cities/surprise.html">Professional headshots in Surprise, AZ</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Arkansas</h3>
+        <ul>
+          <li><a href="/cities/little-rock.html">Professional headshots in Little Rock, AR</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>California</h3>
+        <ul>
+          <li><a href="/cities/los-angeles.html">Professional headshots in Los Angeles, CA</a></li>
+          <li><a href="/cities/san-diego.html">Professional headshots in San Diego, CA</a></li>
+          <li><a href="/cities/san-jose.html">Professional headshots in San Jose, CA</a></li>
+          <li><a href="/cities/san-francisco.html">Professional headshots in San Francisco, CA</a></li>
+          <li><a href="/cities/sacramento.html">Professional headshots in Sacramento, CA</a></li>
+          <li><a href="/cities/long-beach.html">Professional headshots in Long Beach, CA</a></li>
+          <li><a href="/cities/oakland.html">Professional headshots in Oakland, CA</a></li>
+          <li><a href="/cities/bakersfield.html">Professional headshots in Bakersfield, CA</a></li>
+          <li><a href="/cities/irvine.html">Professional headshots in Irvine, CA</a></li>
+          <li><a href="/cities/chula-vista.html">Professional headshots in Chula Vista, CA</a></li>
+          <li><a href="/cities/fremont.html">Professional headshots in Fremont, CA</a></li>
+          <li><a href="/cities/san-bernardino.html">Professional headshots in San Bernardino, CA</a></li>
+          <li><a href="/cities/modesto.html">Professional headshots in Modesto, CA</a></li>
+          <li><a href="/cities/fontana.html">Professional headshots in Fontana, CA</a></li>
+          <li><a href="/cities/santa-clarita.html">Professional headshots in Santa Clarita, CA</a></li>
+          <li><a href="/cities/oxnard.html">Professional headshots in Oxnard, CA</a></li>
+          <li><a href="/cities/moreno-valley.html">Professional headshots in Moreno Valley, CA</a></li>
+          <li><a href="/cities/glendale-ca.html">Professional headshots in Glendale, CA</a></li>
+          <li><a href="/cities/huntington-beach.html">Professional headshots in Huntington Beach, CA</a></li>
+          <li><a href="/cities/santa-rosa.html">Professional headshots in Santa Rosa, CA</a></li>
+          <li><a href="/cities/ontario.html">Professional headshots in Ontario, CA</a></li>
+          <li><a href="/cities/rancho-cucamonga.html">Professional headshots in Rancho Cucamonga, CA</a></li>
+          <li><a href="/cities/elk-grove.html">Professional headshots in Elk Grove, CA</a></li>
+          <li><a href="/cities/corona.html">Professional headshots in Corona, CA</a></li>
+          <li><a href="/cities/lancaster.html">Professional headshots in Lancaster, CA</a></li>
+          <li><a href="/cities/palmdale.html">Professional headshots in Palmdale, CA</a></li>
+          <li><a href="/cities/salinas.html">Professional headshots in Salinas, CA</a></li>
+          <li><a href="/cities/hayward.html">Professional headshots in Hayward, CA</a></li>
+          <li><a href="/cities/oceanside.html">Professional headshots in Oceanside, CA</a></li>
+          <li><a href="/cities/sunnyvale.html">Professional headshots in Sunnyvale, CA</a></li>
+          <li><a href="/cities/escondido.html">Professional headshots in Escondido, CA</a></li>
+          <li><a href="/cities/pomona.html">Professional headshots in Pomona, CA</a></li>
+          <li><a href="/cities/torrance.html">Professional headshots in Torrance, CA</a></li>
+          <li><a href="/cities/pasadena-ca.html">Professional headshots in Pasadena, CA</a></li>
+          <li><a href="/cities/orange.html">Professional headshots in Orange, CA</a></li>
+          <li><a href="/cities/fullerton.html">Professional headshots in Fullerton, CA</a></li>
+          <li><a href="/cities/roseville.html">Professional headshots in Roseville, CA</a></li>
+          <li><a href="/cities/vallejo.html">Professional headshots in Vallejo, CA</a></li>
+          <li><a href="/cities/santa-clara.html">Professional headshots in Santa Clara, CA</a></li>
+          <li><a href="/cities/concord.html">Professional headshots in Concord, CA</a></li>
+          <li><a href="/cities/simi-valley.html">Professional headshots in Simi Valley, CA</a></li>
+          <li><a href="/cities/victorville.html">Professional headshots in Victorville, CA</a></li>
+          <li><a href="/cities/berkeley.html">Professional headshots in Berkeley, CA</a></li>
+          <li><a href="/cities/fresno.html">Professional headshots in Fresno, CA</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Colorado</h3>
+        <ul>
+          <li><a href="/cities/denver.html">Professional headshots in Denver, CO</a></li>
+          <li><a href="/cities/colorado-springs.html">Professional headshots in Colorado Springs, CO</a></li>
+          <li><a href="/cities/fort-collins.html">Professional headshots in Fort Collins, CO</a></li>
+          <li><a href="/cities/lakewood.html">Professional headshots in Lakewood, CO</a></li>
+          <li><a href="/cities/thornton.html">Professional headshots in Thornton, CO</a></li>
+          <li><a href="/cities/arvada.html">Professional headshots in Arvada, CO</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Connecticut</h3>
+        <ul>
+          <li><a href="/cities/bridgeport.html">Professional headshots in Bridgeport, CT</a></li>
+          <li><a href="/cities/new-haven.html">Professional headshots in New Haven, CT</a></li>
+          <li><a href="/cities/stamford.html">Professional headshots in Stamford, CT</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>District of Columbia</h3>
+        <ul>
+          <li><a href="/cities/washington.html">Professional headshots in Washington, DC</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Florida</h3>
+        <ul>
+          <li><a href="/cities/jacksonville.html">Professional headshots in Jacksonville, FL</a></li>
+          <li><a href="/cities/miami.html">Professional headshots in Miami, FL</a></li>
+          <li><a href="/cities/tampa.html">Professional headshots in Tampa, FL</a></li>
+          <li><a href="/cities/orlando.html">Professional headshots in Orlando, FL</a></li>
+          <li><a href="/cities/st-petersburg.html">Professional headshots in St. Petersburg, FL</a></li>
+          <li><a href="/cities/hialeah.html">Professional headshots in Hialeah, FL</a></li>
+          <li><a href="/cities/tallahassee.html">Professional headshots in Tallahassee, FL</a></li>
+          <li><a href="/cities/hollywood.html">Professional headshots in Hollywood, FL</a></li>
+          <li><a href="/cities/miramar.html">Professional headshots in Miramar, FL</a></li>
+          <li><a href="/cities/gainesville.html">Professional headshots in Gainesville, FL</a></li>
+          <li><a href="/cities/port-st-lucie.html">Professional headshots in Port St. Lucie, FL</a></li>
+          <li><a href="/cities/cape-coral.html">Professional headshots in Cape Coral, FL</a></li>
+          <li><a href="/cities/fort-lauderdale.html">Professional headshots in Fort Lauderdale, FL</a></li>
+          <li><a href="/cities/pembroke-pines.html">Professional headshots in Pembroke Pines, FL</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Georgia</h3>
+        <ul>
+          <li><a href="/cities/atlanta.html">Professional headshots in Atlanta, GA</a></li>
+          <li><a href="/cities/columbus-ga.html">Professional headshots in Columbus, GA</a></li>
+          <li><a href="/cities/augusta.html">Professional headshots in Augusta, GA</a></li>
+          <li><a href="/cities/savannah.html">Professional headshots in Savannah, GA</a></li>
+          <li><a href="/cities/athens.html">Professional headshots in Athens, GA</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Hawaii</h3>
+        <ul>
+          <li><a href="/cities/honolulu.html">Professional headshots in Honolulu, HI</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Idaho</h3>
+        <ul>
+          <li><a href="/cities/boise.html">Professional headshots in Boise, ID</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Illinois</h3>
+        <ul>
+          <li><a href="/cities/chicago.html">Professional headshots in Chicago, IL</a></li>
+          <li><a href="/cities/joliet.html">Professional headshots in Joliet, IL</a></li>
+          <li><a href="/cities/naperville.html">Professional headshots in Naperville, IL</a></li>
+          <li><a href="/cities/rockford.html">Professional headshots in Rockford, IL</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Indiana</h3>
+        <ul>
+          <li><a href="/cities/indianapolis.html">Professional headshots in Indianapolis, IN</a></li>
+          <li><a href="/cities/fort-wayne.html">Professional headshots in Fort Wayne, IN</a></li>
+          <li><a href="/cities/evansville.html">Professional headshots in Evansville, IN</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Iowa</h3>
+        <ul>
+          <li><a href="/cities/des-moines.html">Professional headshots in Des Moines, IA</a></li>
+          <li><a href="/cities/cedar-rapids.html">Professional headshots in Cedar Rapids, IA</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Kansas</h3>
+        <ul>
+          <li><a href="/cities/wichita.html">Professional headshots in Wichita, KS</a></li>
+          <li><a href="/cities/olathe.html">Professional headshots in Olathe, KS</a></li>
+          <li><a href="/cities/overland-park.html">Professional headshots in Overland Park, KS</a></li>
+          <li><a href="/cities/kansas-city-ks.html">Professional headshots in Kansas City, KS</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Kentucky</h3>
+        <ul>
+          <li><a href="/cities/louisville.html">Professional headshots in Louisville, KY</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Louisiana</h3>
+        <ul>
+          <li><a href="/cities/new-orleans.html">Professional headshots in New Orleans, LA</a></li>
+          <li><a href="/cities/baton-rouge.html">Professional headshots in Baton Rouge, LA</a></li>
+          <li><a href="/cities/lafayette.html">Professional headshots in Lafayette, LA</a></li>
+          <li><a href="/cities/shreveport.html">Professional headshots in Shreveport, LA</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Maryland</h3>
+        <ul>
+          <li><a href="/cities/baltimore.html">Professional headshots in Baltimore, MD</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Massachusetts</h3>
+        <ul>
+          <li><a href="/cities/boston.html">Professional headshots in Boston, MA</a></li>
+          <li><a href="/cities/worcester.html">Professional headshots in Worcester, MA</a></li>
+          <li><a href="/cities/springfield-ma.html">Professional headshots in Springfield, MA</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Michigan</h3>
+        <ul>
+          <li><a href="/cities/detroit.html">Professional headshots in Detroit, MI</a></li>
+          <li><a href="/cities/grand-rapids.html">Professional headshots in Grand Rapids, MI</a></li>
+          <li><a href="/cities/sterling-heights.html">Professional headshots in Sterling Heights, MI</a></li>
+          <li><a href="/cities/warren.html">Professional headshots in Warren, MI</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Minnesota</h3>
+        <ul>
+          <li><a href="/cities/minneapolis.html">Professional headshots in Minneapolis, MN</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Missouri</h3>
+        <ul>
+          <li><a href="/cities/kansas-city.html">Professional headshots in Kansas City, MO</a></li>
+          <li><a href="/cities/st-louis.html">Professional headshots in St. Louis, MO</a></li>
+          <li><a href="/cities/springfield-mo.html">Professional headshots in Springfield, MO</a></li>
+          <li><a href="/cities/columbia-mo.html">Professional headshots in Columbia, MO</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Nebraska</h3>
+        <ul>
+          <li><a href="/cities/omaha.html">Professional headshots in Omaha, NE</a></li>
+          <li><a href="/cities/lincoln.html">Professional headshots in Lincoln, NE</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Nevada</h3>
+        <ul>
+          <li><a href="/cities/las-vegas.html">Professional headshots in Las Vegas, NV</a></li>
+          <li><a href="/cities/reno.html">Professional headshots in Reno, NV</a></li>
+          <li><a href="/cities/north-las-vegas.html">Professional headshots in North Las Vegas, NV</a></li>
+          <li><a href="/cities/henderson.html">Professional headshots in Henderson, NV</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>New Jersey</h3>
+        <ul>
+          <li><a href="/cities/newark.html">Professional headshots in Newark, NJ</a></li>
+          <li><a href="/cities/jersey-city.html">Professional headshots in Jersey City, NJ</a></li>
+          <li><a href="/cities/paterson.html">Professional headshots in Paterson, NJ</a></li>
+          <li><a href="/cities/elizabeth.html">Professional headshots in Elizabeth, NJ</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>New Mexico</h3>
+        <ul>
+          <li><a href="/cities/albuquerque.html">Professional headshots in Albuquerque, NM</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>New York</h3>
+        <ul>
+          <li><a href="/cities/new-york.html">Professional headshots in New York, NY</a></li>
+          <li><a href="/cities/buffalo.html">Professional headshots in Buffalo, NY</a></li>
+          <li><a href="/cities/rochester.html">Professional headshots in Rochester, NY</a></li>
+          <li><a href="/cities/yonkers.html">Professional headshots in Yonkers, NY</a></li>
+          <li><a href="/cities/syracuse.html">Professional headshots in Syracuse, NY</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>North Carolina</h3>
+        <ul>
+          <li><a href="/cities/charlotte.html">Professional headshots in Charlotte, NC</a></li>
+          <li><a href="/cities/raleigh.html">Professional headshots in Raleigh, NC</a></li>
+          <li><a href="/cities/greensboro.html">Professional headshots in Greensboro, NC</a></li>
+          <li><a href="/cities/durham.html">Professional headshots in Durham, NC</a></li>
+          <li><a href="/cities/winston-salem.html">Professional headshots in Winston-Salem, NC</a></li>
+          <li><a href="/cities/fayetteville.html">Professional headshots in Fayetteville, NC</a></li>
+          <li><a href="/cities/cary.html">Professional headshots in Cary, NC</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Ohio</h3>
+        <ul>
+          <li><a href="/cities/columbus-oh.html">Professional headshots in Columbus, OH</a></li>
+          <li><a href="/cities/toledo.html">Professional headshots in Toledo, OH</a></li>
+          <li><a href="/cities/akron.html">Professional headshots in Akron, OH</a></li>
+          <li><a href="/cities/dayton.html">Professional headshots in Dayton, OH</a></li>
+          <li><a href="/cities/cleveland.html">Professional headshots in Cleveland, OH</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Oklahoma</h3>
+        <ul>
+          <li><a href="/cities/oklahoma-city.html">Professional headshots in Oklahoma City, OK</a></li>
+          <li><a href="/cities/tulsa.html">Professional headshots in Tulsa, OK</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Oregon</h3>
+        <ul>
+          <li><a href="/cities/portland.html">Professional headshots in Portland, OR</a></li>
+          <li><a href="/cities/eugene.html">Professional headshots in Eugene, OR</a></li>
+          <li><a href="/cities/salem.html">Professional headshots in Salem, OR</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Pennsylvania</h3>
+        <ul>
+          <li><a href="/cities/philadelphia.html">Professional headshots in Philadelphia, PA</a></li>
+          <li><a href="/cities/pittsburgh.html">Professional headshots in Pittsburgh, PA</a></li>
+          <li><a href="/cities/allentown.html">Professional headshots in Allentown, PA</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Rhode Island</h3>
+        <ul>
+          <li><a href="/cities/providence.html">Professional headshots in Providence, RI</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>South Carolina</h3>
+        <ul>
+          <li><a href="/cities/charleston.html">Professional headshots in Charleston, SC</a></li>
+          <li><a href="/cities/columbia-sc.html">Professional headshots in Columbia, SC</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Tennessee</h3>
+        <ul>
+          <li><a href="/cities/nashville.html">Professional headshots in Nashville, TN</a></li>
+          <li><a href="/cities/knoxville.html">Professional headshots in Knoxville, TN</a></li>
+          <li><a href="/cities/murfreesboro.html">Professional headshots in Murfreesboro, TN</a></li>
+          <li><a href="/cities/chattanooga.html">Professional headshots in Chattanooga, TN</a></li>
+          <li><a href="/cities/clarksville.html">Professional headshots in Clarksville, TN</a></li>
+          <li><a href="/cities/memphis.html">Professional headshots in Memphis, TN</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Texas</h3>
+        <ul>
+          <li><a href="/cities/houston.html">Professional headshots in Houston, TX</a></li>
+          <li><a href="/cities/san-antonio.html">Professional headshots in San Antonio, TX</a></li>
+          <li><a href="/cities/dallas.html">Professional headshots in Dallas, TX</a></li>
+          <li><a href="/cities/austin.html">Professional headshots in Austin, TX</a></li>
+          <li><a href="/cities/fort-worth.html">Professional headshots in Fort Worth, TX</a></li>
+          <li><a href="/cities/el-paso.html">Professional headshots in El Paso, TX</a></li>
+          <li><a href="/cities/arlington.html">Professional headshots in Arlington, TX</a></li>
+          <li><a href="/cities/plano.html">Professional headshots in Plano, TX</a></li>
+          <li><a href="/cities/laredo.html">Professional headshots in Laredo, TX</a></li>
+          <li><a href="/cities/lubbock.html">Professional headshots in Lubbock, TX</a></li>
+          <li><a href="/cities/garland.html">Professional headshots in Garland, TX</a></li>
+          <li><a href="/cities/amarillo.html">Professional headshots in Amarillo, TX</a></li>
+          <li><a href="/cities/grand-prairie.html">Professional headshots in Grand Prairie, TX</a></li>
+          <li><a href="/cities/brownsville.html">Professional headshots in Brownsville, TX</a></li>
+          <li><a href="/cities/pasadena-tx.html">Professional headshots in Pasadena, TX</a></li>
+          <li><a href="/cities/mesquite.html">Professional headshots in Mesquite, TX</a></li>
+          <li><a href="/cities/mckinney.html">Professional headshots in McKinney, TX</a></li>
+          <li><a href="/cities/killeen.html">Professional headshots in Killeen, TX</a></li>
+          <li><a href="/cities/mcallen.html">Professional headshots in McAllen, TX</a></li>
+          <li><a href="/cities/denton.html">Professional headshots in Denton, TX</a></li>
+          <li><a href="/cities/midland.html">Professional headshots in Midland, TX</a></li>
+          <li><a href="/cities/frisco.html">Professional headshots in Frisco, TX</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Utah</h3>
+        <ul>
+          <li><a href="/cities/salt-lake-city.html">Professional headshots in Salt Lake City, UT</a></li>
+          <li><a href="/cities/west-valley-city.html">Professional headshots in West Valley City, UT</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Virginia</h3>
+        <ul>
+          <li><a href="/cities/virginia-beach.html">Professional headshots in Virginia Beach, VA</a></li>
+          <li><a href="/cities/chesapeake.html">Professional headshots in Chesapeake, VA</a></li>
+          <li><a href="/cities/norfolk.html">Professional headshots in Norfolk, VA</a></li>
+          <li><a href="/cities/richmond.html">Professional headshots in Richmond, VA</a></li>
+          <li><a href="/cities/newport-news.html">Professional headshots in Newport News, VA</a></li>
+          <li><a href="/cities/alexandria.html">Professional headshots in Alexandria, VA</a></li>
+          <li><a href="/cities/hampton.html">Professional headshots in Hampton, VA</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Washington</h3>
+        <ul>
+          <li><a href="/cities/seattle.html">Professional headshots in Seattle, WA</a></li>
+          <li><a href="/cities/spokane.html">Professional headshots in Spokane, WA</a></li>
+          <li><a href="/cities/tacoma.html">Professional headshots in Tacoma, WA</a></li>
+          <li><a href="/cities/bellevue.html">Professional headshots in Bellevue, WA</a></li>
+          <li><a href="/cities/kent.html">Professional headshots in Kent, WA</a></li>
+          <li><a href="/cities/vancouver.html">Professional headshots in Vancouver, WA</a></li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Wisconsin</h3>
+        <ul>
+          <li><a href="/cities/milwaukee.html">Professional headshots in Milwaukee, WI</a></li>
+          <li><a href="/cities/madison.html">Professional headshots in Madison, WI</a></li>
+        </ul>
+      </div>
+      </div>
+      <div class="hero-cta" style="margin-top:28px">
+        <a class="btn" href="/#create">Create my headshots</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <span class="wordmark">ProfessionalHeadshots<span>AI</span></span>
+      <small>ProfessionalHeadshotsAI is an AI headshot generator that turns everyday selfies into studio-quality professional headshots for LinkedIn, resumes, company websites and teams. One-time pricing from $29. Uploaded photos are used only to create your headshots and are deleted within 30 days of delivery.</small>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/#examples">Examples</a>
+      <a href="/#how">How it works</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/cities/">Headshots by city</a>
+      <a href="/about.html">About</a>
+      <a href="/contact.html">Contact</a>
+      <a href="/privacy.html">Privacy</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
