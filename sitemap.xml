@@ -4,6 +4,8 @@
   <url><loc>https://getheadshotai.com/about.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://getheadshotai.com/contact.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://getheadshotai.com/privacy.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://getheadshotai.com/terms.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://getheadshotai.com/refund.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://getheadshotai.com/cities/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://getheadshotai.com/cities/new-york.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://getheadshotai.com/cities/los-angeles.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
