@@ -362,4 +362,14 @@
   <url><loc>https://getheadshotai.com/cities/billings.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://getheadshotai.com/cities/bismarck.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://getheadshotai.com/cities/burlington-vt.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/cities/london.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/cities/toronto.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/cities/dublin.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/cities/amsterdam.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/cities/berlin.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/cities/seoul.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/cities/vienna.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/cities/copenhagen.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/cities/stockholm.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getheadshotai.com/cities/oslo.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
