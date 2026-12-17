@@ -258,14 +258,14 @@
   .hero-pricing a.pop{border-color:var(--accent);background:var(--accent-soft)}
   /* plan comparison table */
   .compare-table{margin-top:34px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--surface)}
-  .compare-table table{width:100%;border-collapse:collapse;font-size:.94rem}
+  .compare-table table{width:100%;border-collapse:collapse;font-size:.94rem;table-layout:fixed}
   .compare-table th,.compare-table td{padding:13px 14px;text-align:center;border-bottom:1px solid var(--line);color:var(--ink-2)}
   .compare-table th:first-child,.compare-table td:first-child{text-align:left;font-weight:700;color:var(--ink)}
   .compare-table thead th{background:var(--bg-soft);color:var(--ink);font-size:.98rem}
   .compare-table thead th small{display:block;font-weight:700;color:var(--accent);font-size:.86rem;margin-top:2px}
   .compare-table tbody tr:last-child td{border-bottom:0}
   .compare-table td.pop-col{background:var(--accent-soft);font-weight:700;color:var(--ink)}
-  @media (max-width:560px){ .compare-table th,.compare-table td{padding:10px 8px;font-size:.84rem} }
+  @media (max-width:560px){ .compare-table{overflow:hidden} .compare-table table{table-layout:fixed;width:100%} .compare-table th,.compare-table td{padding:8px 4px;font-size:.72rem;line-height:1.25;overflow-wrap:break-word} .compare-table th:first-child,.compare-table td:first-child{width:28%} .compare-table thead th{font-size:.78rem} .compare-table thead th small{font-size:.68rem} .compare-table caption{padding:12px 10px 4px !important;font-size:.8rem !important} }
   .price-card ul{list-style:none;margin:18px 0 24px;padding:0;display:grid;gap:10px;color:var(--ink-2);font-size:.96rem}
   .price-card ul li{display:flex;gap:9px}
   .price-card .btn{margin-top:auto}
@@ -343,7 +343,7 @@
 </style>
 </head>
 <body>
-<div class="launchbar"><b>Now live — checkout is open.</b> Upload your selfies, pay once from $29, and download your headshots in about 15 minutes to 2 hours, depending on your plan.</div>
+<div class="launchbar"><b>Now live — checkout is open.</b> Upload your selfies, pay once from $29, download in about 15 minutes to 2 hours by plan.</div>
 <header>
   <div class="wrap nav">
     <a class="wordmark" href="/">ProfessionalHeadshots<span>AI</span></a>
@@ -371,7 +371,7 @@
       <p class="direct"><strong>In short:</strong> get studio-quality professional headshots in St Helier without a photographer or a studio visit. Upload 12–15 selfies, and download your headshots in about 15 minutes to 2 hours, depending on your plan. One-time pricing from $29 (about £22).</p>
       <ul class="hero-points">
           <li><span class="tick" aria-hidden="true">✓</span> Studio-quality portraits made from your own selfies — no camera crew, no studio booking.</li>
-          <li><span class="tick" aria-hidden="true">✓</span> Ready in about 15 minutes to 2 hours, depending on your plan, so you can update LinkedIn the same day.</li>
+          <li><span class="tick" aria-hidden="true">✓</span> Ready in about 15 minutes to 2 hours by plan, so you can update LinkedIn the same day.</li>
           <li><span class="tick" aria-hidden="true">✓</span> Priced in dollars, about £22 and up — one payment, no subscription.</li>
       </ul>
       <div class="facts">
