@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<title>Generate your headshots — ProfessionalHeadshotsAI</title>
+<style>
+  body{font-family:system-ui,sans-serif;margin:0;background:#fff;color:#16233c}
+  main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+  .card{background:#f7f9fc;border:1px solid #e3e9f2;border-radius:20px;padding:24px;margin-top:20px}
+  button{background:#1d4ed8;color:#fff;border:0;border-radius:999px;padding:14px 28px;font-size:1rem;font-weight:700;cursor:pointer}
+  button:disabled{opacity:.5;cursor:not-allowed}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:16px}
+  .grid img{width:100%;border-radius:12px}
+  .muted{color:#5b6b82}
+</style>
+</head>
+<body>
+<main>
+  <h1>Payment received — now generate your headshots</h1>
+  <p class="muted" id="status">Checking your payment…</p>
+
+  <section class="card" id="uploadCard" hidden>
+    <h2>Upload your 1–3 best selfies</h2>
+    <p class="muted">Clear, well-lit photos where your face is fully visible. Each headshot is generated from one selfie in our four background styles.</p>
+    <input type="file" id="files" accept="image/jpeg,image/png,image/webp" multiple />
+    <p><button id="generateBtn" type="button" disabled>Generate my headshots</button></p>
+    <p class="muted" id="genStatus" role="status"></p>
+  </section>
+
+  <section class="card" id="resultsCard" hidden>
+    <h2>Your headshots</h2>
+    <p class="muted" id="resultsStatus">Generating… this usually takes a few minutes. Keep this page open.</p>
+    <div class="grid" id="results"></div>
+  </section>
+</main>
+<script>
+(function(){
+  "use strict";
+  var WORKER_URL = "https://headshot.sanaparween-co.workers.dev";
+  var statusEl = document.getElementById("status");
+  var order = null;
+  try { order = JSON.parse(localStorage.getItem("headshotOrder") || "null"); } catch(e){}
+  if (!order || !order.id || !order.token) {
+    statusEl.textContent = "We could not find your order on this device. Please open this page on the same phone/browser you paid with, or contact support with your payment email.";
+    return;
+  }
+  function api(path, opts){
+    opts = opts || {};
+    opts.headers = Object.assign({ "Content-Type": "application/json", "X-Order-Token": order.token }, opts.headers || {});
+    return fetch(WORKER_URL + path, opts).then(function(r){ return r.json().then(function(d){ return { ok: r.ok, status: r.status, data: d }; }); });
+  }
+  function poll(){
+    return api("/orders/" + order.id).then(function(res){
+      var d = res.data;
+      if (d.status === "paid") {
+        statusEl.textContent = "Payment confirmed for your " + d.plan + " plan.";
+        document.getElementById("uploadCard").hidden = false;
+        if (d.results && d.results.length) showResults(d);
+        if (d.pending > 0) setTimeout(poll, 8000);
+      } else if (d.status === "pending_payment") {
+        statusEl.textContent = "Payment is still confirming — this can take a minute. Do not pay again.";
+        setTimeout(poll, 8000);
+      } else {
+        statusEl.textContent = "There is a problem with this order (" + d.status + "). Contact support with your payment email — do not pay again.";
+      }
+    }).catch(function(){ statusEl.textContent = "Could not check your order. Refresh this page in a minute."; });
+  }
+  function showResults(d){
+    document.getElementById("resultsCard").hidden = false;
+    var grid = document.getElementById("results");
+    grid.innerHTML = "";
+    d.results.forEach(function(url){
+      var a = document.createElement("a"); a.href = url; a.download = ""; a.target = "_blank"; a.rel = "noopener";
+      var img = document.createElement("img"); img.src = url; img.alt = "Your generated professional headshot";
+      a.appendChild(img); grid.appendChild(a);
+    });
+    document.getElementById("resultsStatus").textContent =
+      d.results.length + " headshot(s) ready — tap one to download." +
+      (d.pending ? " " + d.pending + " still generating…" : "") +
+      (d.failed ? " " + d.failed + " failed; contact support for a free regeneration." : "");
+  }
+  var filesEl = document.getElementById("files"), genBtn = document.getElementById("generateBtn"), genStatus = document.getElementById("genStatus");
+  filesEl.addEventListener("change", function(){ genBtn.disabled = !(filesEl.files.length >= 1 && filesEl.files.length <= 3); });
+  function readAsDataUri(file){
+    return new Promise(function(resolve, reject){
+      var reader = new FileReader();
+      reader.onload = function(){ resolve(reader.result); };
+      reader.onerror = reject;
+      reader.readAsDataURL(file);
+    });
+  }
+  genBtn.addEventListener("click", function(){
+    genBtn.disabled = true;
+    genStatus.textContent = "Uploading and starting generation…";
+    Promise.all(Array.prototype.slice.call(filesEl.files, 0, 3).map(readAsDataUri)).then(function(images){
+      return api("/orders/" + order.id + "/generate", { method: "POST", body: JSON.stringify({ images: images }) });
+    }).then(function(res){
+      if (!res.ok) throw new Error(res.data.error || "generation failed");
+      genStatus.textContent = "Generation started for " + res.data.submitted + " headshot(s).";
+      document.getElementById("resultsCard").hidden = false;
+      setTimeout(poll, 8000);
+    }).catch(function(err){
+      genBtn.disabled = false;
+      genStatus.textContent = "Could not start generation: " + err.message + ". Nothing extra was charged.";
+    });
+  });
+  poll();
+})();
+</script>
+</body>
+</html>

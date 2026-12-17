@@ -638,7 +638,7 @@
           <button class="btn" type="button" id="checkoutBtn" style="width:100%" disabled aria-disabled="true">Launching soon — checkout opens at launch</button>
           <div class="notice" id="checkoutNotice" role="status">
             Checkout is not open yet, so no payment can be taken and nothing is uploaded. When checkout opens, this same button will take you to secure checkout for the plan and background above.
-            <br /><a href="mailto:sanallc09@gmail.com?subject=Tell%20me%20when%20ProfessionalHeadshotsAI%20checkout%20opens">Email me when checkout opens</a>
+            <br /><a href="mailto:mnfsanllc@gmail.com?subject=Tell%20me%20when%20ProfessionalHeadshotsAI%20checkout%20opens">Email me when checkout opens</a>
           </div>
         </aside>
       </div>
@@ -1097,8 +1097,45 @@
     });
   });
 
-  // Checkout is not open yet: the button is disabled and the notice above is
-  // always visible. Nothing is uploaded and nothing is charged until launch.
+  // Checkout wiring (ready, closed until Dodo links are filled in):
+  // 1) Paste the three live Dodo buy links into DODO_LINKS below.
+  // 2) Deploy worker.js with KV binding ORDERS + secrets (see worker README).
+  // While any link is empty the button stays disabled and nothing is charged.
+  var WORKER_URL = "https://headshot.sanaparween-co.workers.dev";
+  var DODO_LINKS = { basic: "https://checkout.dodopayments.com/buy/pdt_0NtwV9Q3Mk2E0WAzlYXrG", professional: "https://checkout.dodopayments.com/buy/pdt_0NtwVEGq9VGXLJX3bhUd2", executive: "https://checkout.dodopayments.com/buy/pdt_0NtwVKVEu8CfG4gNrxrQV" };
+  var checkoutBtn = document.getElementById("checkoutBtn");
+  var checkoutNotice = document.getElementById("checkoutNotice");
+  // Fail closed: only open checkout when the deployed Worker exposes the
+  // prepared /orders + /health contract with gate + checkout configured.
+  // (17 Dec 2026 deployed gate has no /health or /orders, so this stays closed.)
+  if (DODO_LINKS.basic && DODO_LINKS.professional && DODO_LINKS.executive) {
+    fetch(WORKER_URL + "/health").then(function(r){ return r.json(); }).then(function(h){
+      if (h && h.ok && h.gateConfigured && h.checkoutConfigured) {
+        checkoutBtn.disabled = false;
+        checkoutBtn.removeAttribute("aria-disabled");
+        checkoutBtn.textContent = "Continue to secure checkout";
+        checkoutNotice.textContent = "Secure checkout by Dodo Payments. After payment you will return here to upload your best selfies and generate your headshots.";
+      }
+    }).catch(function(){});
+  }
+  checkoutBtn.addEventListener("click", function(){
+    if (checkoutBtn.disabled) return;
+    if (state.best.length === 0) { checkoutNotice.textContent = "Tap 1–3 of your best selfies above first, then check out."; return; }
+    checkoutBtn.disabled = true;
+    checkoutBtn.textContent = "Opening secure checkout…";
+    fetch(WORKER_URL + "/orders", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ plan: state.plan, backdrop: state.backdrop })
+    }).then(function(r){ return r.json(); }).then(function(data){
+      if (!data.checkout_url) throw new Error("no checkout url");
+      try { localStorage.setItem("headshotOrder", JSON.stringify({ id: data.order_id, token: data.order_token, plan: state.plan })); } catch(e){}
+      window.location.href = data.checkout_url;
+    }).catch(function(){
+      checkoutBtn.disabled = false;
+      checkoutBtn.textContent = "Continue to secure checkout";
+      checkoutNotice.textContent = "Checkout could not open. Please try again in a minute — nothing was charged.";
+    });
+  });
 
   document.querySelectorAll(".chip").forEach(function(chip){
     chip.addEventListener("click", function(){
